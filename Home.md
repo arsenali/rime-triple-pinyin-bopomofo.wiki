@@ -1,4 +1,3 @@
-Welcome to the rime-triple-pinyin-bopomofo wiki!
 
 # 安裝說明
 
