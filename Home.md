@@ -32,26 +32,20 @@
 ---
 # 五類漢字編碼
 
-和李氏三拼方案一樣，本方案亦可輸入原碼、全拼、拼音、注音、國羅等五類漢字編碼，請參考：
-
-[五類漢字編碼](https://github.com/arsenali/rime-triple-pinyin-lssp/wiki#五类汉字编码)
+和李氏三拼方案一樣，本方案亦可輸入原碼、全拼、拼音、注音、國羅等五類漢字編碼，請參考[五類漢字編碼](https://github.com/arsenali/rime-triple-pinyin-lssp/wiki#五类汉字编码)。
 
 <br>
 
----
+
 # 主題（皮膚）
 
-本方案和李氏三拼共用主題和皮膚，請參考：
-
-[主題（皮膚）](https://github.com/arsenali/rime-triple-pinyin-lssp/wiki#主题皮肤)
+本方案和李氏三拼共用主題和皮膚，請參考[主题皮肤](https://github.com/arsenali/rime-triple-pinyin-lssp/wiki/主题皮肤)。
 
 
 <br>
 
----
+
 # 鍵盤操作
 
-同李氏三拼，請參考：
-
-[鍵盤操作](https://github.com/arsenali/rime-triple-pinyin-lssp/wiki#键盘操作)
+同李氏三拼，請參考[键盘操作](https://github.com/arsenali/rime-triple-pinyin-lssp/wiki#键盘操作)。
 
