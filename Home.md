@@ -27,3 +27,23 @@ Welcome to the rime-triple-pinyin-bopomofo wiki!
  注：7個空韻音節“ㄓㄔㄕㄖㄗㄘㄙ”也需輸入一個韻母“ㄭ”（和韻母ㄛ共鍵）。
 
 通過以上規則，任意前兩碼“聲介韻”組合將會產生三個不同的音節，將在第三碼中進行去重。
+
+<br>
+
+---
+# 五類漢字編碼
+
+和李氏三拼方案一樣，本方案亦可輸入原碼、全拼、拼音、注音、國羅等五類漢字編碼，請參考：
+
+[五類漢字編碼](https://github.com/arsenali/rime-triple-pinyin-lssp/wiki#五类汉字编码)
+
+<br>
+
+---
+# 主題（皮膚）
+
+本方案和李氏三拼共用主題和皮膚，請參考：
+
+[主題（皮膚）](https://github.com/arsenali/rime-triple-pinyin-lssp/wiki#主题皮肤)
+
+
