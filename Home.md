@@ -47,3 +47,12 @@ Welcome to the rime-triple-pinyin-bopomofo wiki!
 [主題（皮膚）](https://github.com/arsenali/rime-triple-pinyin-lssp/wiki#主题皮肤)
 
 
+<br>
+
+---
+# 鍵盤操作
+
+同李氏三拼，請參考：
+
+[鍵盤操作](https://github.com/arsenali/rime-triple-pinyin-lssp/wiki#键盘操作)
+
