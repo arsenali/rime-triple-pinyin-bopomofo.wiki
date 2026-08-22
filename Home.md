@@ -1,11 +1,7 @@
 
 # 安裝說明
 
-同李氏三拼，請參考：
-
-[安卓版和windows版](https://github.com/arsenali/rime-triple-pinyin-lssp/wiki/安卓版和windows版)
-
-[苹果版](https://github.com/arsenali/rime-triple-pinyin-lssp/wiki/苹果版)
+同李氏三拼，請參考[安装方法](https://github.com/arsenali/rime-triple-pinyin-lssp/wiki/安装方法)。
 
 ---
 本頁面主要對去重原理進行介紹。
@@ -32,7 +28,7 @@
 ---
 # 五類漢字編碼
 
-和李氏三拼方案一樣，本方案亦可輸入原碼、全拼、拼音、注音、國羅等五類漢字編碼，請參考[五類漢字編碼](https://github.com/arsenali/rime-triple-pinyin-lssp/wiki#五类汉字编码)。
+和李氏三拼方案一樣，本方案亦可輸入原碼、全拼、拼音、注音、國羅等五類漢字編碼，請參考[五类汉字编码](https://github.com/arsenali/rime-triple-pinyin-lssp/wiki#五类汉字编码)。
 
 <br>
 
